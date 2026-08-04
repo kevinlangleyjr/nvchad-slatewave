@@ -22,7 +22,7 @@ A dark [NvChad](https://nvchad.com) theme built around a slate foundation and a 
 |---|---|
 | `lua/themes/slatewave.lua` | The base46 theme: `base_16` (syntax), `base_30` (UI chrome), and `polish_hl` overrides that nail the Slatewave scope → color mapping |
 
-The `polish_hl` block mirrors the exact TreeSitter and `:syntax` mapping shared with [`neovim-slatewave`](../neovim-slatewave) and `vscode-slatewave`, so the same code lights up the same way everywhere: teal strings, rose numbers, sky keywords, purple storage, teal-2 types, amber specials.
+The `polish_hl` block mirrors the exact TreeSitter and `:syntax` mapping shared with [`neovim-slatewave`](https://github.com/kevinlangleyjr/neovim-slatewave) and `vscode-slatewave`, so the same code lights up the same way everywhere: teal strings, rose numbers, sky keywords, purple storage, teal-2 types, amber specials.
 
 ---
 
@@ -118,7 +118,18 @@ M.base46 = {
 
 ## Slatewave family
 
-One palette, everywhere you work. See the full set at **[getslatewave.com](https://getslatewave.com)**.
+One palette. Every tool.
+
+- **Editors** — [VSCode](https://github.com/kevinlangleyjr/vscode-slatewave) · [JetBrains](https://github.com/kevinlangleyjr/jetbrains-slatewave) · [Xcode](https://github.com/kevinlangleyjr/xcode-slatewave) · [Sublime Text](https://github.com/kevinlangleyjr/sublime-text-slatewave) · [Zed](https://github.com/kevinlangleyjr/zed-slatewave) · [Neovim](https://github.com/kevinlangleyjr/neovim-slatewave) · [Helix](https://github.com/kevinlangleyjr/helix-slatewave)
+- **Terminals** — [Alacritty](https://github.com/kevinlangleyjr/alacritty-slatewave) · [Ghostty](https://github.com/kevinlangleyjr/ghostty-slatewave) · [iTerm2](https://github.com/kevinlangleyjr/iterm2-slatewave) · [kitty](https://github.com/kevinlangleyjr/kitty-slatewave) · [Warp](https://github.com/kevinlangleyjr/warp-slatewave) · [WezTerm](https://github.com/kevinlangleyjr/wezterm-slatewave) · [Windows Terminal](https://github.com/kevinlangleyjr/windows-terminal-slatewave)
+- **Prompts** — [Oh My Posh](https://github.com/kevinlangleyjr/slatewave-omp) · [Powerlevel10k](https://github.com/kevinlangleyjr/p10k-slatewave) · [Starship](https://github.com/kevinlangleyjr/starship-slatewave)
+- **Multiplexer** — [tmux](https://github.com/kevinlangleyjr/tmux-slatewave)
+- **CLI** — [bat](https://github.com/kevinlangleyjr/bat-slatewave) · [delta](https://github.com/kevinlangleyjr/delta-slatewave) · [LSD](https://github.com/kevinlangleyjr/lsd-slatewave) · [btop](https://github.com/kevinlangleyjr/btop-slatewave)
+- **Notes** — [Obsidian](https://github.com/kevinlangleyjr/obsidian-slatewave) · [Logseq](https://github.com/kevinlangleyjr/logseq-slatewave) · [MarkEdit](https://github.com/kevinlangleyjr/markedit-slatewave) · [Anytype](https://github.com/kevinlangleyjr/anytype-slatewave)
+- **Launchers** — [Alfred](https://github.com/kevinlangleyjr/alfred-slatewave) · [Raycast](https://github.com/kevinlangleyjr/raycast-slatewave)
+- **Chat** — [Slack](https://github.com/kevinlangleyjr/slack-slatewave)
+
+See [getslatewave.com](https://getslatewave.com) for the full family.
 
 ## License
 
